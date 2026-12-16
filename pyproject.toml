@@ -22,7 +22,7 @@ classifiers = [
     "Topic :: Security :: Cryptography",
 ]
 dependencies = [
-    "chia-blockchain==2.7.5",
+    "chia-blockchain==2.7.6",
 ]
 optional-dependencies = { dev = [
     "pytest",
